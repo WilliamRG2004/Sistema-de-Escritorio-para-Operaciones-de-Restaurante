@@ -1,0 +1,748 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|c:\\users\\personal\\desktop\\se agrego reportes\\grupo_5 restaurante\\grupo_5 restaurante\\presentacion\\formreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formpedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formpedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formpedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formpedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formreservamesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formreservamesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formtipoevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formtipoevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\datos\\dpedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|solutionrelative:datos\\dpedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formtiporeserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formtiporeserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formmesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formmesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\datos\\dproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|solutionrelative:datos\\dproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\datos\\dcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|solutionrelative:datos\\dcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\datos\\dcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|solutionrelative:datos\\dcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AEDFB7D-7529-4EF5-BE4E-F54D219843D3}|Negocio\\Negocio.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\negocio\\ntipoevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AEDFB7D-7529-4EF5-BE4E-F54D219843D3}|Negocio\\Negocio.csproj|solutionrelative:negocio\\ntipoevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formreportes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formreportes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AEDFB7D-7529-4EF5-BE4E-F54D219843D3}|Negocio\\Negocio.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\negocio\\npedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AEDFB7D-7529-4EF5-BE4E-F54D219843D3}|Negocio\\Negocio.csproj|solutionrelative:negocio\\npedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\datos\\dreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|solutionrelative:datos\\dreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\datos\\dmesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|solutionrelative:datos\\dmesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AEDFB7D-7529-4EF5-BE4E-F54D219843D3}|Negocio\\Negocio.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\negocio\\nreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AEDFB7D-7529-4EF5-BE4E-F54D219843D3}|Negocio\\Negocio.csproj|solutionrelative:negocio\\nreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\datos\\dtipoevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|solutionrelative:datos\\dtipoevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\datos\\dtiporeserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|solutionrelative:datos\\dtiporeserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AEDFB7D-7529-4EF5-BE4E-F54D219843D3}|Negocio\\Negocio.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\negocio\\nproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AEDFB7D-7529-4EF5-BE4E-F54D219843D3}|Negocio\\Negocio.csproj|solutionrelative:negocio\\nproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\datos\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|solutionrelative:datos\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AEDFB7D-7529-4EF5-BE4E-F54D219843D3}|Negocio\\Negocio.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\negocio\\nreservamesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AEDFB7D-7529-4EF5-BE4E-F54D219843D3}|Negocio\\Negocio.csproj|solutionrelative:negocio\\nreservamesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formreservamesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formreservamesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\datos\\dreservamesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|solutionrelative:datos\\dreservamesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formpedido.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formpedido.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formmesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formmesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formreserva.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formreserva.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\presentacion\\formtipoevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5911B0-22C2-4CBB-9E3A-1C628EFC4EF6}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formtipoevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\datos\\dusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|solutionrelative:datos\\dusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\datos\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7079B421-7A2C-4DE9-A093-71811E67BA7B}|Datos\\Datos.csproj|solutionrelative:datos\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormReserva.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReserva.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormReserva.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReserva.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormReserva.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T17:42:19.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormReserva.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReserva.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormReserva.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReserva.cs",
+              "RelativeToolTip": "Presentacion\\FormReserva.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAwwAcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T17:42:20.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormReportes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReportes.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormReportes.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReportes.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormReportes.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T16:12:31.438Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormReservaMesa.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReservaMesa.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormReservaMesa.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReservaMesa.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormReservaMesa.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:10:05.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormPedido.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormPedido.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormPedido.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormPedido.cs",
+              "RelativeToolTip": "Presentacion\\FormPedido.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAQwB8BAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T03:43:35.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormProducto.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormProducto.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormProducto.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormProducto.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormProducto.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T18:23:43.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormTipoEvento.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormTipoEvento.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormTipoEvento.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormTipoEvento.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormTipoEvento.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T00:46:01.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormCategoria.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormCategoria.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormCategoria.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormCategoria.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormCategoria.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T03:07:02.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormPedido.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormPedido.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormPedido.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormPedido.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormPedido.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T15:03:59.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormCategoria.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormCategoria.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormCategoria.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormCategoria.cs",
+              "RelativeToolTip": "Presentacion\\FormCategoria.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAuwGoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T03:38:17.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DPedido.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DPedido.cs",
+              "RelativeDocumentMoniker": "Datos\\DPedido.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DPedido.cs",
+              "RelativeToolTip": "Datos\\DPedido.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAIwIEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T14:47:03.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormUsuario.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormUsuario.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T22:20:47.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormTipoReserva.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormTipoReserva.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormTipoReserva.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormTipoReserva.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormTipoReserva.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T01:38:12.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormPrincipal.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormPrincipal.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T19:44:38.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormMesa.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormMesa.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormMesa.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormMesa.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormMesa.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T22:30:21.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormMenu.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormMenu.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormMenu.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormMenu.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormMenu.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T19:44:41.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormCliente.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormCliente.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormCliente.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormCliente.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormCliente.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T22:55:56.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormReportes.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReportes.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormReportes.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReportes.cs",
+              "RelativeToolTip": "Presentacion\\FormReportes.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAjwCIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T16:16:22.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "NTipoEvento.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Negocio\\NTipoEvento.cs",
+              "RelativeDocumentMoniker": "Negocio\\NTipoEvento.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Negocio\\NTipoEvento.cs",
+              "RelativeToolTip": "Negocio\\NTipoEvento.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA5wCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T16:30:22.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DCliente.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DCliente.cs",
+              "RelativeDocumentMoniker": "Datos\\DCliente.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DCliente.cs",
+              "RelativeToolTip": "Datos\\DCliente.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowE8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T22:55:52.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DProducto.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DProducto.cs",
+              "RelativeDocumentMoniker": "Datos\\DProducto.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DProducto.cs",
+              "RelativeToolTip": "Datos\\DProducto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T02:27:38.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DCategoria.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DCategoria.cs",
+              "RelativeDocumentMoniker": "Datos\\DCategoria.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DCategoria.cs",
+              "RelativeToolTip": "Datos\\DCategoria.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T23:55:35.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FormReportes.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReportes.Designer.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormReportes.Designer.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReportes.Designer.cs",
+              "RelativeToolTip": "Presentacion\\FormReportes.Designer.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAkwHQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T22:54:26.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NPedido.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Negocio\\NPedido.cs",
+              "RelativeDocumentMoniker": "Negocio\\NPedido.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Negocio\\NPedido.cs",
+              "RelativeToolTip": "Negocio\\NPedido.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwDEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T14:47:07.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DReserva.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DReserva.cs",
+              "RelativeDocumentMoniker": "Datos\\DReserva.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DReserva.cs",
+              "RelativeToolTip": "Datos\\DReserva.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAADwv5wAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T01:37:47.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DMesa.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DMesa.cs",
+              "RelativeDocumentMoniker": "Datos\\DMesa.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DMesa.cs",
+              "RelativeToolTip": "Datos\\DMesa.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T23:16:53.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DTipoEvento.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DTipoEvento.cs",
+              "RelativeDocumentMoniker": "Datos\\DTipoEvento.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DTipoEvento.cs",
+              "RelativeToolTip": "Datos\\DTipoEvento.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAjwFEAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T17:56:02.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DTipoReserva.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DTipoReserva.cs",
+              "RelativeDocumentMoniker": "Datos\\DTipoReserva.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DTipoReserva.cs",
+              "RelativeToolTip": "Datos\\DTipoReserva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T15:07:36.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "NReserva.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Negocio\\NReserva.cs",
+              "RelativeDocumentMoniker": "Negocio\\NReserva.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Negocio\\NReserva.cs",
+              "RelativeToolTip": "Negocio\\NReserva.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCEAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T19:23:56.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "NProducto.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Negocio\\NProducto.cs",
+              "RelativeDocumentMoniker": "Negocio\\NProducto.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Negocio\\NProducto.cs",
+              "RelativeToolTip": "Negocio\\NProducto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T15:09:52.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Reserva.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\Reserva.cs",
+              "RelativeDocumentMoniker": "Datos\\Reserva.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\Reserva.cs",
+              "RelativeToolTip": "Datos\\Reserva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T16:59:54.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FormMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormMenu.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormMenu.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormMenu.cs",
+              "RelativeToolTip": "Presentacion\\FormMenu.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAmwEoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T19:20:58.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DReservaMesa.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DReservaMesa.cs",
+              "RelativeDocumentMoniker": "Datos\\DReservaMesa.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DReservaMesa.cs",
+              "RelativeToolTip": "Datos\\DReservaMesa.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T18:46:29.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FormMenu.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormMenu.Designer.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormMenu.Designer.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormMenu.Designer.cs",
+              "RelativeToolTip": "Presentacion\\FormMenu.Designer.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAlwHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T23:39:16.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "NReservaMesa.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Negocio\\NReservaMesa.cs",
+              "RelativeDocumentMoniker": "Negocio\\NReservaMesa.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Negocio\\NReservaMesa.cs",
+              "RelativeToolTip": "Negocio\\NReservaMesa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T19:06:27.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FormReservaMesa.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReservaMesa.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormReservaMesa.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReservaMesa.cs",
+              "RelativeToolTip": "Presentacion\\FormReservaMesa.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwE0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T18:46:37.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FormMesa.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormMesa.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormMesa.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormMesa.cs",
+              "RelativeToolTip": "Presentacion\\FormMesa.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAA3wCUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T22:30:22.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "FormProducto.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormProducto.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormProducto.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormProducto.cs",
+              "RelativeToolTip": "Presentacion\\FormProducto.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T18:31:08.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "FormPedido.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormPedido.Designer.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormPedido.Designer.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormPedido.Designer.cs",
+              "RelativeToolTip": "Presentacion\\FormPedido.Designer.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAlwMUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T14:06:07.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FormCliente.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormCliente.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormCliente.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormCliente.cs",
+              "RelativeToolTip": "Presentacion\\FormCliente.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwDcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T18:54:35.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FormUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormUsuario.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormUsuario.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormUsuario.cs",
+              "RelativeToolTip": "Presentacion\\FormUsuario.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T14:10:54.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\Program.cs",
+              "RelativeDocumentMoniker": "Presentacion\\Program.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\Program.cs",
+              "RelativeToolTip": "Presentacion\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T14:47:06.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FormReserva.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReserva.Designer.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormReserva.Designer.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormReserva.Designer.cs",
+              "RelativeToolTip": "Presentacion\\FormReserva.Designer.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAmwM4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T19:26:04.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "FormTipoEvento.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormTipoEvento.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormTipoEvento.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Presentacion\\FormTipoEvento.cs",
+              "RelativeToolTip": "Presentacion\\FormTipoEvento.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowC8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T17:55:38.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "DUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DUsuario.cs",
+              "RelativeDocumentMoniker": "Datos\\DUsuario.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\DUsuario.cs",
+              "RelativeToolTip": "Datos\\DUsuario.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAcwGwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T14:13:08.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\Cliente.cs",
+              "RelativeDocumentMoniker": "Datos\\Cliente.cs",
+              "ToolTip": "C:\\Users\\Personal\\Desktop\\SE AGREGO REPORTES\\Grupo_5 Restaurante\\Grupo_5 Restaurante\\Datos\\Cliente.cs",
+              "RelativeToolTip": "Datos\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T17:06:45.687Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

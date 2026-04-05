@@ -1,0 +1,36 @@
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Datos\bin\Debug\Datos.dll.config
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Datos\bin\Debug\Datos.dll
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Datos\bin\Debug\Datos.pdb
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Datos\bin\Debug\EntityFramework.dll
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Datos\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Datos\bin\Debug\EntityFramework.xml
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Datos\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Datos\obj\Debug\Datos.dll
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Datos\obj\Debug\Datos.pdb
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\bin\Debug\Datos.dll.config
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\bin\Debug\Datos.dll
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\bin\Debug\Datos.pdb
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\bin\Debug\EntityFramework.dll
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\bin\Debug\EntityFramework.xml
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\obj\Debug\Datos.dll
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\obj\Debug\Datos.pdb
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\bin\Debug\Datos.dll.config
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\bin\Debug\Datos.dll
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\bin\Debug\Datos.pdb
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\bin\Debug\EntityFramework.dll
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\bin\Debug\EntityFramework.xml
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\obj\Debug\Datos.dll
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Datos\obj\Debug\Datos.pdb

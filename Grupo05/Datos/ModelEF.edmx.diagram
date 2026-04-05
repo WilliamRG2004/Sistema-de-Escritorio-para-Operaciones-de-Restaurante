@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="d53dccd7c5784ca79198999d53615c0c" Name="Diagram1" ZoomLevel="94">
+        <EntityTypeShape EntityType="ModelEF.Categoria" Width="1.5" PointX="4.75" PointY="2.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ModelEF.Cliente" Width="1.5" PointX="10.25" PointY="1.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ModelEF.Mesa" Width="1.5" PointX="14.25" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="ModelEF.Pedido" Width="1.75" PointX="6.375" PointY="6.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ModelEF.PedidoDetalle" Width="1.5" PointX="6.5" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ModelEF.Producto" Width="1.5" PointX="4.5" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ModelEF.Reserva" Width="1.5" PointX="8.875" PointY="4.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ModelEF.ReservaMesa" Width="1.5" PointX="11.125" PointY="4.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ModelEF.TipoEvento" Width="1.5" PointX="12.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ModelEF.TipoReserva" Width="1.5" PointX="11.125" PointY="7.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ModelEF.Usuario" Width="1.5" PointX="9" PointY="8.5" IsExpanded="true" />
+        <AssociationConnector Association="ModelEF.FK_Producto_Categoria" ManuallyRouted="false" />
+        <AssociationConnector Association="ModelEF.FK_Reserva_Cliente" ManuallyRouted="false" />
+        <AssociationConnector Association="ModelEF.FK_MesaReserva_Mesa" ManuallyRouted="false" />
+        <AssociationConnector Association="ModelEF.FK_Pedido_Reserva" ManuallyRouted="false" />
+        <AssociationConnector Association="ModelEF.FK_Pedido_Usuario" ManuallyRouted="false" />
+        <AssociationConnector Association="ModelEF.FK_PedidoDetalle_Pedido" ManuallyRouted="false" />
+        <AssociationConnector Association="ModelEF.FK_PedidoDetalle_Producto" ManuallyRouted="false" />
+        <AssociationConnector Association="ModelEF.FK_MesaReserva_Reserva" ManuallyRouted="false" />
+        <AssociationConnector Association="ModelEF.FK_Reserva_TipoEvento" ManuallyRouted="false" />
+        <AssociationConnector Association="ModelEF.FK_Reserva_TipoReserva" ManuallyRouted="false" >
+        </AssociationConnector>
+        <AssociationConnector Association="ModelEF.FK_Reserva_Usuario" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="ModelEF.sysdiagrams" Width="1.5" PointX="20" PointY="9.5" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

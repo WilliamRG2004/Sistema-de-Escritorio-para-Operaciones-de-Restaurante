@@ -1,0 +1,95 @@
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.csproj.AssemblyReference.cache
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormCategoria.resources
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormCliente.resources
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormMesa.resources
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormPrincipal.resources
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormProducto.resources
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormTipoReserva.resources
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormUsuario.resources
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.Properties.Resources.resources
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.csproj.GenerateResource.cache
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.csproj.CoreCompileInputs.cache
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\bin\Debug\Presentacion.exe.config
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\bin\Debug\Presentacion.exe
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\bin\Debug\Presentacion.pdb
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\bin\Debug\Datos.dll
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\bin\Debug\EntityFramework.dll
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\bin\Debug\Negocio.dll
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\bin\Debug\Datos.pdb
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\bin\Debug\Datos.dll.config
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\bin\Debug\Negocio.pdb
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\bin\Debug\EntityFramework.xml
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presenta.BC77CD05.Up2Date
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.exe
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.pdb
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormReserva.resources
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormReservaMesa.resources
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormMenu.resources
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormPedido.resources
+C:\Users\Personal\source\repos\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormTipoEventos.resources
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Presentacion.exe.config
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Presentacion.exe
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Presentacion.pdb
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Datos.dll
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\EntityFramework.dll
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Negocio.dll
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Datos.pdb
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Datos.dll.config
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Negocio.pdb
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\EntityFramework.xml
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.csproj.AssemblyReference.cache
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormCategoria.resources
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormCliente.resources
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormMenu.resources
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormMesa.resources
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormPedido.resources
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormPrincipal.resources
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormProducto.resources
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormReportes.resources
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormReserva.resources
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormReservaMesa.resources
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormTipoEventos.resources
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormTipoReserva.resources
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormUsuario.resources
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.Properties.Resources.resources
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.csproj.GenerateResource.cache
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.csproj.CoreCompileInputs.cache
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presenta.BC77CD05.Up2Date
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.exe
+C:\Users\Marco\Downloads\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.pdb
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Presentacion.exe.config
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Presentacion.exe
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Presentacion.pdb
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Datos.dll
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\EntityFramework.dll
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Negocio.dll
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Datos.pdb
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Datos.dll.config
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\Negocio.pdb
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\EntityFramework.xml
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.csproj.AssemblyReference.cache
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormCategoria.resources
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormCliente.resources
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormMenu.resources
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormMesa.resources
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormPedido.resources
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormPrincipal.resources
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormProducto.resources
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormReportes.resources
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormReserva.resources
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormReservaMesa.resources
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormTipoEventos.resources
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormTipoReserva.resources
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.FormUsuario.resources
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.Properties.Resources.resources
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.csproj.GenerateResource.cache
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.csproj.CoreCompileInputs.cache
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presenta.BC77CD05.Up2Date
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.exe
+C:\Users\Personal\Desktop\SE AGREGO REPORTES\Grupo_5 Restaurante\Grupo_5 Restaurante\Presentacion\obj\Debug\Presentacion.pdb
